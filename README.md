@@ -1,10 +1,18 @@
 ### Evgeni Gatsinski
 
-I build quantitative research and trading tools in Python, covering market microstructure, factor models and machine learning, all evaluated out of sample.
+I'm a quant developer. I build trading systems, backtesting engines and research pipelines in Python, with tests and CI on every project. Predictive models are evaluated out of sample, and I publish the result whether or not the idea works.
 
-- [**trading-framework**](https://github.com/egatzinski/trading-framework): modular order-book pipeline with a live Binance feed, replay, pluggable strategies, PnL and backtests
-- [**momentum-crash-timing**](https://github.com/egatzinski/momentum-crash-timing): an ML meta-model for timing momentum, evaluated walk-forward without look-ahead
-- [**tweet-activity-stock-returns**](https://github.com/egatzinski/tweet-activity-stock-returns): do tweets predict returns? Purged walk-forward evaluation against simple baselines
-- [**cinema-booking-concurrency**](https://github.com/egatzinski/cinema-booking-concurrency): a real race condition, with thread-safe and asyncio fixes and deterministic tests
+| Project | Question or problem | Result |
+|---|---|---|
+| [**trading-framework**](https://github.com/egatzinski/trading-framework) | One engine for live data, replay and backtests | Replaying a recorded run reproduces its orders and equity curve exactly, checked by a test. Orders are simulated. |
+| [**momentum-crash-timing**](https://github.com/egatzinski/momentum-crash-timing) | Can machine learning time momentum crashes? | No: average out-of-sample AUC of 0.50 across 45 configurations. Simple volatility-scaling beat plain momentum's Sharpe ratio in all 45. |
+| [**cinema-booking-concurrency**](https://github.com/egatzinski/cinema-booking-concurrency) | A real double-booking race condition | Double-booked in 23 of 200 unsafe runs, and in none with the thread-safe or asyncio fix. |
+| [**tweet-activity-stock-returns**](https://github.com/egatzinski/tweet-activity-stock-returns) | Do tweets predict short-term stock returns? | No: across 85,176 tweets on 100 companies, tweet features added at most about 2 percentage points of accuracy over a simple baseline. |
+
+**Volatility-scaling against plain momentum and the ML timing rules, 2000–2026**
+
+[![Growth and drawdown of plain momentum, two ML timing rules and volatility-scaled momentum](https://raw.githubusercontent.com/egatzinski/momentum-crash-timing/main/docs/figures/performance.png)](https://github.com/egatzinski/momentum-crash-timing#results)
+
+<sub>12-month momentum on 49 US industries, before transaction costs. `always_on` is plain momentum, `pause` and `flip` follow the ML signal, and `vol_scaled` uses no model.</sub>
 
 [LinkedIn](https://www.linkedin.com/in/evgenigatsinski/)
