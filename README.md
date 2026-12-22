@@ -8,6 +8,7 @@ I'm a quant developer. I build trading systems, backtesting engines and research
 | [**momentum-crash-timing**](https://github.com/egatzinski/momentum-crash-timing) | Can machine learning time momentum crashes? | No: average out-of-sample AUC of 0.50 across 45 configurations. Simple volatility-scaling beat plain momentum's Sharpe ratio in all 45. |
 | [**cinema-booking-concurrency**](https://github.com/egatzinski/cinema-booking-concurrency) | A real double-booking race condition | Double-booked in 23 of 200 unsafe runs, and in none with the thread-safe or asyncio fix. |
 | [**tweet-activity-stock-returns**](https://github.com/egatzinski/tweet-activity-stock-returns) | Do tweets predict short-term stock returns? | No: across 85,176 tweets on 100 companies, tweet features added at most about 2 percentage points of accuracy over a simple baseline. |
+| [**handwritten-digit-recognition**](https://github.com/egatzinski/handwritten-digit-recognition) | Turn a photo of handwritten numbers into a CSV table | Read 97.4% of numbers exactly on 100 unseen generated pages, against 78.4% for an MNIST CNN baseline. Not yet measured on real notebooks. Rebuilt from my MSc dissertation. |
 
 **Volatility-scaling against plain momentum and the ML timing rules, 2000–2026**
 
