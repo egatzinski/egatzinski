@@ -1,13 +1,13 @@
 ### Evgeni Gatsinski
 
-I build quantitative research and trading tools in Python, covering market microstructure, factor models and machine learning. Everything is evaluated out of sample, and I publish the result whether or not the idea works.
+I'm a quant developer. I build trading systems, backtesting engines and research pipelines in Python, with tests and CI on every project. Predictive models are evaluated out of sample, and I publish the result whether or not the idea works.
 
 | Project | Question or problem | Result |
 |---|---|---|
-| [**momentum-crash-timing**](https://github.com/egatzinski/momentum-crash-timing) | Can machine learning time momentum crashes? | No: average out-of-sample AUC of 0.50 across 45 configurations. Simple volatility-scaling beat plain momentum's Sharpe ratio in all 45. |
-| [**tweet-activity-stock-returns**](https://github.com/egatzinski/tweet-activity-stock-returns) | Do tweets predict short-term stock returns? | No: across 85,176 tweets on 100 companies, tweet features added at most about 2 percentage points of accuracy over a simple baseline. |
 | [**trading-framework**](https://github.com/egatzinski/trading-framework) | One engine for live data, replay and backtests | Replaying a recorded run reproduces its orders and equity curve exactly, checked by a test. Orders are simulated. |
+| [**momentum-crash-timing**](https://github.com/egatzinski/momentum-crash-timing) | Can machine learning time momentum crashes? | No: average out-of-sample AUC of 0.50 across 45 configurations. Simple volatility-scaling beat plain momentum's Sharpe ratio in all 45. |
 | [**cinema-booking-concurrency**](https://github.com/egatzinski/cinema-booking-concurrency) | A real double-booking race condition | Double-booked in 23 of 200 unsafe runs, and in none with the thread-safe or asyncio fix. |
+| [**tweet-activity-stock-returns**](https://github.com/egatzinski/tweet-activity-stock-returns) | Do tweets predict short-term stock returns? | No: across 85,176 tweets on 100 companies, tweet features added at most about 2 percentage points of accuracy over a simple baseline. |
 
 **Volatility-scaling against plain momentum and the ML timing rules, 2000–2026**
 
